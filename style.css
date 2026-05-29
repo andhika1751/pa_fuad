@@ -1,0 +1,39 @@
+body {
+    background-color: #0a0e17; /* Background gelap */
+    color: #e2e8f0;
+    font-family: 'Segoe UI', sans-serif;
+    display: flex; justify-content: center; align-items: center;
+    height: 100vh; margin: 0;
+}
+
+.quiz-card {
+    background: #111827; /* Panel gelap */
+    padding: 2rem; border-radius: 16px;
+    border: 1px solid #1f2937;
+    width: 100%; max-width: 600px;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3);
+}
+
+.options-grid { 
+    display: grid; 
+    grid-template-columns: 1fr 1fr; /* 2x2 grid */
+    gap: 15px; 
+    margin-top: 25px;
+}
+
+button {
+    padding: 20px; 
+    background: #1e293b; 
+    border: 1px solid #334155; 
+    border-radius: 10px;
+    color: white; 
+    cursor: pointer; 
+    transition: 0.3s;
+    font-weight: 500;
+}
+
+button:hover { background: #334155; border-color: #6366f1; }
+
+/* Feedback warna */
+button.correct { background-color: #059669 !important; border-color: #059669; }
+button.wrong { background-color: #dc2626 !important; border-color: #dc2626; }
